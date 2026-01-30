@@ -1,3 +1,4 @@
+#!/bin/sh -e
 umask 0022
 redo mode1
 MODE=$(../../redo/py -c \

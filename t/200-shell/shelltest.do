@@ -1,3 +1,4 @@
+#!/usr/local/bin/zsh --emulate sh -e
 set +e
 export SHELLTEST_QUIET=1
 cd ..

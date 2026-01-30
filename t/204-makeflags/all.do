@@ -1,3 +1,4 @@
+#!/bin/sh -e
 # Make sure we can survive if a process closes all file descriptors,
 # including any jobserver file descriptors, as long as they also
 # unset MAKEFLAGS.

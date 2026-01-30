@@ -1,3 +1,4 @@
+#!/bin/sh -e
 redo-ifchange ../redo/whichpython $1.in
 read py <../redo/whichpython
 (
